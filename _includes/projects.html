@@ -2,7 +2,7 @@
 {% assign gh = person.social.github %}
 <section class="section" id="projects" aria-labelledby="projects-title">
   <div class="container">
-    {% capture projects_desc %}Course and personal work, straight from my [GitHub]({{ gh.url }}). Featured work will grow here as projects take shape.{% endcapture %}
+    {% capture projects_desc %}A collection of personal projects, coursework, and open-source contributions from my [GitHub]({{ gh.url }}).{% endcapture %}
     {% include section-head.html num="02" eyebrow="Projects" micro="PROJECT ARCHIVE" title="Things I've built" desc=projects_desc %}
 
     {% assign projects = site.data.projects %}

@@ -23,6 +23,10 @@
       <div class="card" data-reveal-group>
         <dl class="fact-list">
           <div data-reveal>
+            <dt>Current role</dt>
+            <dd>{{ person.work.role }} at {{ person.work.company }}</dd>
+          </div>
+          <div data-reveal>
             <dt>Education</dt>
             <dd>{{ person.about.facts.education }}</dd>
           </div>
@@ -39,8 +43,8 @@
             </dd>
           </div>
           <div data-reveal>
-            <dt>Looking for</dt>
-            <dd>{{ person.about.facts.looking_for }}</dd>
+            <dt>Collaboration</dt>
+            <dd>{{ person.about.facts.collaboration }}</dd>
           </div>
         </dl>
       </div>

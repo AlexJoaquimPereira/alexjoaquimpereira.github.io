@@ -1,6 +1,6 @@
 # ============================================================
 # PROFILE DATA — the single place to edit personal information.
-# Everything on the site renders from this file.
+# Personal details and most homepage copy render from this file.
 # Only add information that is true; leave keys out otherwise.
 # ============================================================
 
@@ -17,58 +17,74 @@ education:
   institution: "Goa College of Engineering"
   programme: "Computer Engineering"
 
+# --- Current work ---------------------------------------------
+work:
+  role: "Operations and Systems Associate"
+  company: "Wizard of HCM"
+
 # --- Hero ------------------------------------------------------
 hero:
   introduction: >-
-    Computer Engineering grad from GEC with hands-on corporate experience
-    in QA Automation. Proficient in Core Java, Python, C++, and JavaScript,
-    with specialized technical expertise in building automation frameworks
-    using Selenium WebDriver and Cucumber (BDD).
+    I'm an Operations and Systems Associate at Wizard of HCM and a Computer
+    Engineering graduate from GEC. My background spans QA automation with
+    Selenium WebDriver and Cucumber (BDD), and software development in Core Java,
+    Python, C++, and JavaScript. Outside work, I build personal projects,
+    contribute to open source, and explore AI.
   facts:
     - "Computer Engineer (2026)"
-    - "Working as an Operations and Systems Associate at Wizard of HCM"
+    - "Currently learning Workday HCM"
     - "Curious about AI Research"
     - "Open Source & Cloud (AWS) Enthusiast"
   actions:
-    - label: "View projects"
+    - label: "Explore projects"
       url: "#projects"
       primary: true
     - label: "Read articles"
       url: "#writing"
-    - label: "Contact me"
+    - label: "Get in touch"
       url: "#contact"
 
 # --- About ----------------------------------------------------
 about:
   body:
     - >-
-      I am a Computer Engineer graduated from GEC with a strong foundation
-      in software development, test automation,
-      and full-stack web applications. Driven by curiosity and a passion for
-      open-source technologies, cloud computing, and Artificial Intelligence,
-      I love transforming complex ideas into functional, scalable software.
+      I am a Computer Engineering graduate from Goa College of Engineering,
+      now working as an Operations and Systems Associate at Wizard of HCM.
+      I am currently learning Workday HCM and have a background in software
+      development, test automation, and full-stack web applications. Driven by
+      curiosity and a passion for open-source technologies, cloud computing,
+      and artificial intelligence, I enjoy transforming complex ideas into
+      functional software.
     - >-
-      My technical journey includes hands-on experience in both building
-      and breaking software. During my time as an Engineering Intern at
-      OneShield India, I focused on QA and Test Automation, writing robust
-      test cases for enterprise-level software using Selenium and Cucumber.
+      My technical journey includes hands-on experience in both building and
+      breaking software. During my time as an Engineering Intern at OneShield
+      India, I focused on QA and test automation, writing robust test cases
+      for enterprise-level software using Selenium WebDriver and Cucumber (BDD).
+      My programming background includes Core Java, Python, C++, and JavaScript.
       On the development side, I enjoy building responsive cross-platform
       applications, having developed a full-stack social networking application
       using the MERN stack and React Native.
     - >-
-      Beyond coding, I thrive in fast-paced, collaborative environments.
-      Whether I’m regularly tackling algorithmic challenges in competitive
-      programming contests or leading a team to manage live events as a
-      Coordinator for our technical festival, TECHNIX, I enjoy problem-solving
-      under pressure and driving projects to success.
+      Outside work, my personal projects include OpenCode Cache Engine, a
+      prompt-cache optimization and telemetry tool for OpenCode, and Povitr
+      Pustok, an offline-first Konkani Catholic Bible reader for Android.
+      I also contribute upstream to projects such as Craft Anything and
+      CADCraft, and continue exploring AI and cloud computing, including AWS.
     - >-
-      If you're interested in contributing in some open-source projects I
-      work on, feel free to [get in touch](#contact).
+      Beyond coding, I enjoy tackling algorithmic challenges through competitive
+      programming, as well as quizzes, trivia, and writing. During my time at
+      GEC, I also led a team to manage live events as a Coordinator for our
+      technical festival, TECHNIX. I enjoy problem-solving under pressure and
+      working with others.
+    - >-
+      This site is where I share what I'm building and learning. If you're
+      interested in contributing to some of the open-source projects I work on,
+      feel free to [get in touch](#contact).
   facts:
     education: "Computer Engineering, Goa College of Engineering, 2026"
-    learning: ["AI/ML Engineering", "Agentic AI", "Workday HCM"]
+    learning: ["Workday HCM", "AI/ML Engineering", "Agentic AI"]
     interests: ["QA and Automation", "AI/ML", "AI Security Research", "Quizzes & trivia", "Writing"]
-    looking_for: "Collaboration on open-source projects"
+    collaboration: "Open-source projects and technical discussions"
 
 # --- Skills (grouped tags — no proficiency ratings) -----------
 skills:
@@ -112,9 +128,9 @@ resume:
 # --- Contact ----------------------------------------------------
 contact:
   blurb: >-
-    Whether it's a project idea, a question, or just a hello; my inbox is
-    open. The form below reaches me directly, or find me on any of these
-    platforms.
+    Whether it's a project idea, an open-source collaboration, a technical
+    question, or just a hello, feel free to get in touch. The form below reaches
+    me directly, or you can find me on these platforms.
   # Formspree endpoint (replace with your own if it ever changes).
   formspree: "https://formspree.io/f/mqagapka"
   # To show your email address publicly, uncomment:
