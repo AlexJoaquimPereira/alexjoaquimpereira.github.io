@@ -125,6 +125,8 @@ social:
 
 # --- Résumé ----------------------------------------------------
 resume:
+  # Retain the link for future use; the About section hides it while disabled.
+  visible: false
   # Replace with a local PDF when available: url: "/assets/resume.pdf", external: false
   url: "https://www.canva.com/design/DAGgRbG5r3o/v1TpgL3DjNWYawsVF0B8Yg/view?utm_content=DAGgRbG5r3o&utm_campaign=designshare&utm_medium=link&utm_source=viewer"
   external: true

@@ -8,16 +8,16 @@
         {% for paragraph in person.about.body %}
         <p data-reveal>{{ paragraph | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
         {% endfor %}
+        {% if person.resume and person.resume.visible != false %}
         <p data-reveal>
-          {% if person.resume %}
           {% if person.resume.external %}
           <a class="btn btn-ghost" href="{{ person.resume.url }}" target="_blank" rel="noopener noreferrer">View résumé <span aria-hidden="true">↗</span><span class="visually-hidden"> (opens in a new tab)</span></a>
           {% else %}
           <!-- [PLACEHOLDER: RESUME PDF] — add your PDF at {{ person.resume.url }} -->
           <a class="btn btn-ghost" href="{{ person.resume.url | relative_url }}">View résumé</a>
           {% endif %}
-          {% endif %}
         </p>
+        {% endif %}
       </div>
 
       <div class="card" data-reveal-group>

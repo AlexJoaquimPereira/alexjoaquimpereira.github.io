@@ -115,9 +115,10 @@ Do not fabricate content — an honest empty state beats a fake entry.
 automatically; until then an empty framed slot renders (no placeholder text
 is ever shown to visitors).
 
-**Résumé** → currently a Canva link in `_data/profile.yml`. To use a PDF:
-set `resume.url: "/assets/resume.pdf"` and `resume.external: false`, then
-add the file.
+**Résumé** → the About section's résumé link is hidden with
+`resume.visible: false` in `_data/profile.yml`. Set it to `true` to show the
+configured Canva link again. To use a PDF, set
+`resume.url: "/assets/resume.pdf"` and `resume.external: false`, then add the file.
 
 ## Design notes
 
