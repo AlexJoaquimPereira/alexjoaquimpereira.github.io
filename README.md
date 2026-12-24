@@ -10,7 +10,7 @@ everything.
 
 ```
 ├── _config.yml             Jekyll settings (URL, permalinks)
-├── _data/profile.yml       ALL personal data: name, education, hero, about,
+├── _data/profile.yml       Personal data: name, work, education, hero, about,
 │                           skills, social links, résumé, contact, GitHub cards
 ├── _data/projects.yml      Project cards (one YAML entry per project)
 ├── _posts/                 Articles — one Markdown file per post
@@ -33,8 +33,9 @@ everything.
 
 ## Common tasks
 
-**Edit personal info** → `_data/profile.yml` (name, education, skills, links,
-hero copy, about paragraphs). Every section of the site updates from it.
+**Edit personal info** → `_data/profile.yml` (name, current role, education,
+skills, links, hero copy, about paragraphs). Update the public site description
+in `_config.yml` if the profile's focus changes.
 
 **Add a project** → append an entry to `_data/projects.yml`:
 
