@@ -32,7 +32,7 @@ hero:
     contribute to open source, and explore AI.
   facts:
     - "Computer Engineer (2026)"
-    - "Currently learning Workday HCM"
+    - "Learning Workday HCM & Integrations"
     - "Curious about AI Research"
     - "Open Source & Cloud (AWS) Enthusiast"
   actions:
@@ -50,11 +50,15 @@ about:
     - >-
       I am a Computer Engineering graduate from Goa College of Engineering,
       now working as an Operations and Systems Associate at Wizard of HCM.
-      I am currently learning Workday HCM and have a background in software
-      development, test automation, and full-stack web applications. Driven by
-      curiosity and a passion for open-source technologies, cloud computing,
-      and artificial intelligence, I enjoy transforming complex ideas into
-      functional software.
+      I have a background in software development, test automation, and
+      full-stack web applications. Driven by curiosity and a passion for
+      open-source technologies, cloud computing, and artificial intelligence,
+      I enjoy transforming complex ideas into functional software.
+    - >-
+      I am currently learning Workday HCM and Workday Integrations, with a
+      particular interest in how agentic AI could help orchestrate integration
+      workflows, automate repetitive tasks, and support reliable exception
+      handling.
     - >-
       My technical journey includes hands-on experience in both building and
       breaking software. During my time as an Engineering Intern at OneShield
@@ -82,7 +86,7 @@ about:
       feel free to [get in touch](#contact).
   facts:
     education: "Computer Engineering, Goa College of Engineering, 2026"
-    learning: ["Workday HCM", "AI/ML Engineering", "Agentic AI"]
+    learning: ["Workday HCM", "Workday Integrations", "AI/ML Engineering", "Agentic AI for integrations"]
     interests: ["QA and Automation", "AI/ML", "AI Security Research", "Quizzes & trivia", "Writing"]
     collaboration: "Open-source projects and technical discussions"
 
