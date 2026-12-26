@@ -86,7 +86,7 @@ about:
       feel free to [get in touch](#contact).
   facts:
     education: "Computer Engineering, Goa College of Engineering, 2026"
-    learning: ["Workday HCM", "Workday Integrations", "AI/ML Engineering", "Agentic AI for integrations"]
+    learning: ["Workday HCM", "Workday Integrations", "AI/ML Engineering", "Agentic AI integrations"]
     interests: ["QA and Automation", "AI/ML", "AI Security Research", "Quizzes & trivia", "Writing"]
     collaboration: "Open-source projects and technical discussions"
 
@@ -106,22 +106,22 @@ social:
     label: "LinkedIn"
     handle: "alex-joaquim-pereira"
     url: "https://www.linkedin.com/in/alex-joaquim-pereira/"
-  instagram:
-    label: "Instagram"
-    handle: "@hanv_alexpereira"
-    url: "https://instagram.com/hanv_alexpereira"
-  exercism:
-    label: "Exercism"
-    handle: "@AlexJoaquimPereira"
-    url: "https://exercism.org/profiles/AlexJoaquimPereira"
-  codechef:
-    label: "CodeChef"
-    handle: "alexpereira"
-    url: "https://www.codechef.com/users/alexpereira"
-  linktree:
-    label: "Linktree"
-    handle: "alexjoaquimpereira"
-    url: "https://linktr.ee/alexjoaquimpereira"
+#  instagram:
+#    label: "Instagram"
+#    handle: "@hanv_alexpereira"
+#    url: "https://instagram.com/hanv_alexpereira"
+#    exercism:
+#      label: "Exercism"
+#      handle: "@AlexJoaquimPereira"
+#      url: "https://exercism.org/profiles/AlexJoaquimPereira"
+#    codechef:
+#      label: "CodeChef"
+#      handle: "alexpereira"
+#      url: "https://www.codechef.com/users/alexpereira"
+#    linktree:
+#      label: "Linktree"
+#      handle: "alexjoaquimpereira"
+#      url: "https://linktr.ee/alexjoaquimpereira"
 
 # --- Résumé ----------------------------------------------------
 resume:
