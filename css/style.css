@@ -1427,19 +1427,296 @@ a.card-link:focus-visible {
   gap: var(--sp-1) var(--sp-4);
 }
 
-/* ---------- 404 ---------- */
+/* ---------- 404: NERV terminal ---------- */
 .error-page {
-  min-height: 70vh;
-  display: grid;
-  place-content: center;
-  text-align: center;
-  gap: var(--sp-4);
-  padding: var(--sp-6);
+  padding-block: clamp(2rem, 4.5vw, 3.5rem) var(--sp-5);
 }
 
-.error-page h1 {
-  font-size: clamp(2rem, 6vw, 3rem);
+/* Theme-aware palette applied directly to the page surface: no panel, frame,
+   shadow, or tinted backdrop. */
+.error-terminal {
+  --term-ink: #24131f;
+  --term-muted: #5f4b55;
+  --term-line: rgba(36, 19, 31, 0.16);
+  --term-line-strong: rgba(36, 19, 31, 0.36);
+  --term-alert: #8f431b;
+  --term-hot: #8f2a5c;
+  --term-tape-a: #c26a2c;
+  --term-tape-b: #24131f;
+  --term-btn-bg: #66023c;
+  --term-btn-hover: #4b1740;
+  --term-btn-ink: #ffffff;
+
+  color: var(--term-ink);
+}
+
+[data-theme="dark"] .error-terminal {
+  --term-ink: #f5efe7;
+  --term-muted: #c4b4bd;
+  --term-line: rgba(245, 239, 231, 0.16);
+  --term-line-strong: rgba(245, 239, 231, 0.36);
+  --term-alert: #e9a15d;
+  --term-hot: #d06a9e;
+  --term-tape-a: #e9a15d;
+  --term-tape-b: #171017;
+  --term-btn-bg: #e9a15d;
+  --term-btn-hover: #f3b679;
+  --term-btn-ink: #1a1017;
+}
+
+.error-terminal :focus-visible {
+  outline-color: var(--term-alert);
+  outline-offset: 3px;
+}
+
+.error-chrome {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-3);
+  padding: 0 0 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--term-muted);
+}
+
+.error-chrome-id {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  color: var(--term-ink);
+}
+
+.error-chrome-badge {
+  display: inline-block;
+  padding: 0.12rem 0.38rem 0.1rem;
+  border: 1px solid color-mix(in srgb, var(--term-alert) 55%, transparent);
+  border-radius: 2px;
+  color: var(--term-alert);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.error-chrome-lamps {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+}
+
+.error-chrome-lamps i {
+  width: 0.42rem;
+  height: 0.42rem;
+  border-radius: 50%;
+  background: var(--term-line-strong);
+}
+
+.error-chrome-lamps i:first-child {
+  background: var(--term-alert);
+}
+
+.error-chrome-lamps i:nth-child(2) {
+  background: var(--term-hot);
+}
+
+.error-chrome-lamps i:last-child {
+  opacity: 0.45;
+}
+
+.error-tape {
+  height: 0.45rem;
+  background: repeating-linear-gradient(
+    -45deg,
+    var(--term-tape-a) 0 0.55rem,
+    var(--term-tape-b) 0.55rem 1.1rem
+  );
+}
+
+.error-screen {
+  padding: clamp(1.5rem, 4vw, 2.5rem) 0 0;
+}
+
+.error-topline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sp-2) var(--sp-4);
+  margin-bottom: clamp(1.5rem, 4vw, 2.4rem);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.error-pattern {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
   margin: 0;
+  font-size: 0.78rem;
+  color: var(--term-muted);
+}
+
+.error-pattern::before {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  flex-shrink: 0;
+  background: var(--term-alert);
+}
+
+.error-pattern strong {
+  color: var(--term-alert);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.error-trace {
+  margin: 0;
+  color: var(--term-muted);
+}
+
+.error-display {
+  margin: 0 0 clamp(1.5rem, 4vw, 2.25rem);
+  font-family: "Times New Roman", "Liberation Serif", Georgia, serif;
+  font-stretch: condensed;
+  font-weight: 800;
+  line-height: 0.82;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
+.error-code,
+.error-signal {
+  display: block;
+  width: fit-content;
+  transform: scaleX(0.9);
+  transform-origin: left center;
+}
+
+.error-code {
+  font-size: clamp(7.25rem, 22vw, 13.5rem);
+  line-height: 0.76;
+  letter-spacing: -0.055em;
+  color: var(--term-alert);
+}
+
+.error-signal {
+  margin-top: 0.16em;
+  font-size: clamp(2rem, 7.4vw, 4.75rem);
+  line-height: 0.92;
+  letter-spacing: -0.025em;
+  color: var(--term-ink);
+}
+
+.error-slash {
+  margin-right: 0.16em;
+  color: var(--term-hot);
+}
+
+.error-body {
+  display: grid;
+  gap: var(--sp-4);
+  justify-items: start;
+  border-top: 1px solid var(--term-line);
+  padding-top: clamp(1.1rem, 3vw, 1.5rem);
+}
+
+.error-message {
+  margin: 0;
+  max-width: 50ch;
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: var(--term-muted);
+}
+
+.error-message strong {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--term-ink);
+}
+
+.error-actions {
+  margin: 0;
+}
+
+.error-btn {
+  padding: 0.72rem 1.05rem;
+  border-color: var(--term-btn-bg);
+  background: var(--term-btn-bg);
+  color: var(--term-btn-ink);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.error-btn:hover {
+  border-color: var(--term-btn-hover);
+  background: var(--term-btn-hover);
+  color: var(--term-btn-ink);
+  filter: none;
+}
+
+.error-btn span[aria-hidden="true"] {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.error-telemetry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-2) var(--sp-5);
+  margin-top: clamp(1.5rem, 4vw, 2.1rem);
+  padding-top: var(--sp-3);
+  border-top: 1px solid var(--term-line);
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--term-muted);
+}
+
+.error-telemetry strong {
+  margin-left: 0.25em;
+  color: var(--term-alert);
+  font-weight: 700;
+}
+
+@media (max-width: 36em) {
+  .error-chrome-state {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .error-pattern::before {
+    animation: error-blink 3.2s steps(1, end) infinite;
+  }
+}
+
+@keyframes error-blink {
+  0%,
+  82%,
+  100% {
+    opacity: 1;
+  }
+  86%,
+  92% {
+    opacity: 0.25;
+  }
 }
 
 /* ---------- Responsive ---------- */
