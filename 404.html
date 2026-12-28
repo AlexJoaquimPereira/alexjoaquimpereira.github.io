@@ -1,14 +1,49 @@
 ---
 layout: default
+title: Page not found
+description: "404 — Signal lost. The page you're looking for doesn't exist or has moved."
 ---
 
-<section class="error-page">
-  <p class="muted">404</p>
-  <h1>Page not found</h1>
-  <p class="muted" style="max-width: 36ch;">
-    The page you're looking for doesn't exist or has moved.
-  </p>
-  <p>
-    <a class="btn" href="{{ '/' | relative_url }}">Back to the homepage</a>
-  </p>
+<section class="error-page" aria-labelledby="error-title">
+  <div class="container">
+    <div class="error-terminal">
+      <div class="error-chrome" aria-hidden="true">
+        <span class="error-chrome-id"><span class="error-chrome-badge">NERV</span> Central Dogma</span>
+        <span class="error-chrome-lamps"><i></i><i></i><i></i></span>
+        <span class="error-chrome-state">Terminal 04 / Offline</span>
+      </div>
+      <div class="error-tape" aria-hidden="true"></div>
+
+      <div class="error-screen">
+        <div class="error-topline">
+          <p class="error-pattern"><span class="error-pattern-key">Pattern:</span> <strong>Unknown</strong></p>
+          <p class="error-trace" aria-hidden="true">Trace 404 / No Response</p>
+        </div>
+
+        <h1 class="error-display" id="error-title">
+          <span class="visually-hidden">Page not found: </span>
+          <span class="error-code">404</span>
+          <span class="error-signal"><span class="error-slash" aria-hidden="true">/</span> Signal Lost</span>
+        </h1>
+
+        <div class="error-body">
+          <p class="error-message">
+            <strong>Page not found.</strong>
+            The page you're looking for doesn't exist or has moved.
+          </p>
+          <p class="error-actions">
+            <a class="btn error-btn" href="{{ '/' | relative_url }}">
+              <span aria-hidden="true">←</span> Back to the homepage
+            </a>
+          </p>
+        </div>
+
+        <div class="error-telemetry" aria-hidden="true">
+          <span><span class="error-telemetry-key">Node</span> <strong>404</strong></span>
+          <span><span class="error-telemetry-key">Uplink</span> <strong>Severed</strong></span>
+          <span><span class="error-telemetry-key">Retry</span> <strong>None</strong></span>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
