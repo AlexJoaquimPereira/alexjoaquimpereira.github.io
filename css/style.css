@@ -1427,6 +1427,16 @@ a.card-link:focus-visible {
   gap: var(--sp-1) var(--sp-4);
 }
 
+/* Display face for the 404 headline — Bodoni Moda 900 (SIL OFL 1.1).
+   Self-hosted ASCII subset; licence in assets/fonts/OFL-BodoniModa.txt. */
+@font-face {
+  font-family: "Bodoni Moda";
+  src: url("../assets/fonts/bodoni-moda-900.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 /* ---------- 404: NERV terminal ---------- */
 .error-page {
   padding-block: clamp(2rem, 4.5vw, 3.5rem) var(--sp-5);
@@ -1583,9 +1593,8 @@ a.card-link:focus-visible {
 
 .error-display {
   margin: 0 0 clamp(1.5rem, 4vw, 2.25rem);
-  font-family: "Times New Roman", "Liberation Serif", Georgia, serif;
-  font-stretch: condensed;
-  font-weight: 800;
+  font-family: "Bodoni Moda", "Times New Roman", "Liberation Serif", Georgia, serif;
+  font-weight: 900;
   line-height: 0.82;
   letter-spacing: -0.04em;
   text-transform: uppercase;
