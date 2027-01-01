@@ -24,6 +24,7 @@ everything.
 ├── js/main.js              Theme, reveals, parallax, stats fallback, form
 └── assets/
     ├── favicon.svg
+    ├── fonts/              ← Bodoni Moda 900 subset (SIL OFL 1.1) + licence
     └── images/
         ├── profile.jpg     ← drop your photo here (4:5 portrait works best)
         ├── og-image.png    ← social preview (1200×630, then uncomment in head)
